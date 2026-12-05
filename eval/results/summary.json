@@ -1,0 +1,168 @@
+{
+  "n_total": 40,
+  "n_in_scope": 34,
+  "n_out_of_scope": 6,
+  "retrieval": {
+    "400": {
+      "num_chunks": 183,
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.625
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.75,
+        "mrr@5": 0.55
+      },
+      "questions_without_gold_chunk": []
+    },
+    "800": {
+      "num_chunks": 70,
+      "dense": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.5
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      },
+      "hybrid": {
+        "recall@1": 0.25,
+        "recall@3": 0.5,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      },
+      "questions_without_gold_chunk": []
+    },
+    "1200": {
+      "num_chunks": 46,
+      "dense": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.4583333333333333
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.625
+      },
+      "hybrid": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.5
+      },
+      "questions_without_gold_chunk": []
+    }
+  },
+  "answers": {
+    "400": {
+      "correct": 0.75,
+      "n_correct": 3,
+      "n_in_scope": 4,
+      "refusal_oos": 1.0,
+      "n_refused_oos": 1,
+      "n_oos": 1,
+      "false_refusal_in_scope": 0.0
+    },
+    "800": {
+      "correct": 1.0,
+      "n_correct": 4,
+      "n_in_scope": 4,
+      "refusal_oos": 1.0,
+      "n_refused_oos": 1,
+      "n_oos": 1,
+      "false_refusal_in_scope": 0.0,
+      "grounded": 1.0,
+      "n_grounded": 4,
+      "n_answered": 4
+    },
+    "1200": {
+      "correct": 0.75,
+      "n_correct": 3,
+      "n_in_scope": 4,
+      "refusal_oos": 1.0,
+      "n_refused_oos": 1,
+      "n_oos": 1,
+      "false_refusal_in_scope": 0.25
+    }
+  },
+  "plain": {
+    "correct": 0.5,
+    "n_correct": 2,
+    "refusal_oos": 0.0,
+    "n_refused_oos": 0,
+    "n_in_scope": 4,
+    "n_oos": 1
+  },
+  "domain_correct": {
+    "fees": {
+      "correct": 1,
+      "n": 1
+    },
+    "exam": {
+      "correct": 1,
+      "n": 1
+    },
+    "hostel": {
+      "correct": 1,
+      "n": 1
+    },
+    "mess": {
+      "correct": 1,
+      "n": 1
+    }
+  },
+  "failures": [
+    {
+      "cs": "400",
+      "id": "Q31",
+      "type": "in_scope",
+      "bucket": "Retrieval miss",
+      "question": "What is served for breakfast on Tuesday?",
+      "rank": null,
+      "answer": "Breakfast on Tuesday includes Milk/Tea/Coffee, Bread‑Jam, Butter, Fruits/Egg, and Sprouts (moong, chana) as listed in the daily menu[1]."
+    },
+    {
+      "cs": "1200",
+      "id": "Q22",
+      "type": "in_scope",
+      "bucket": "Abbreviations",
+      "question": "When is the NLP mid-term exam for AIDS students?",
+      "rank": null,
+      "answer": "I don't know based on the available IIIT Raichur documents."
+    }
+  ],
+  "bucket_counts": {
+    "Retrieval miss": 1,
+    "Wrong ranking": 0,
+    "Table parsing": 0,
+    "Abbreviations": 1,
+    "Outdated document": 0,
+    "Ignored context": 0
+  },
+  "ranked_not_first": [
+    "Q02",
+    "Q22",
+    "Q31"
+  ],
+  "rank_distribution": {
+    "2-5": 3,
+    "1": 1
+  }
+}

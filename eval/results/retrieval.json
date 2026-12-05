@@ -1,0 +1,142 @@
+{
+  "chunk_sizes": [
+    400,
+    800,
+    1200
+  ],
+  "modes": [
+    "dense",
+    "bm25",
+    "hybrid"
+  ],
+  "ks": [
+    1,
+    3,
+    5
+  ],
+  "n_questions": 4,
+  "configs": {
+    "400": {
+      "num_chunks": 183,
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.625
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.75,
+        "mrr@5": 0.55
+      },
+      "questions_without_gold_chunk": []
+    },
+    "800": {
+      "num_chunks": 70,
+      "dense": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.5
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      },
+      "hybrid": {
+        "recall@1": 0.25,
+        "recall@3": 0.5,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      },
+      "questions_without_gold_chunk": []
+    },
+    "1200": {
+      "num_chunks": 46,
+      "dense": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.4583333333333333
+      },
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.625
+      },
+      "hybrid": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 0.75,
+        "mrr@5": 0.5
+      },
+      "questions_without_gold_chunk": []
+    }
+  },
+  "per_question": {
+    "400|dense": {
+      "Q02": 2,
+      "Q22": 1,
+      "Q27": 1,
+      "Q31": null
+    },
+    "400|bm25": {
+      "Q02": 1,
+      "Q22": null,
+      "Q27": 1,
+      "Q31": null
+    },
+    "400|hybrid": {
+      "Q02": 1,
+      "Q22": 5,
+      "Q27": 1,
+      "Q31": null
+    },
+    "800|dense": {
+      "Q02": 2,
+      "Q22": 1,
+      "Q27": 2,
+      "Q31": null
+    },
+    "800|bm25": {
+      "Q02": 1,
+      "Q22": null,
+      "Q27": 1,
+      "Q31": null
+    },
+    "800|hybrid": {
+      "Q02": 2,
+      "Q22": 4,
+      "Q27": 1,
+      "Q31": 4
+    },
+    "1200|dense": {
+      "Q02": 2,
+      "Q22": null,
+      "Q27": 1,
+      "Q31": 3
+    },
+    "1200|bm25": {
+      "Q02": 1,
+      "Q22": null,
+      "Q27": 1,
+      "Q31": 2
+    },
+    "1200|hybrid": {
+      "Q02": 2,
+      "Q22": null,
+      "Q27": 1,
+      "Q31": 2
+    }
+  }
+}

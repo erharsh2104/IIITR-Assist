@@ -1,0 +1,459 @@
+{
+  "default": {
+    "chunk_size": 800,
+    "mode": "hybrid",
+    "k": 5
+  },
+  "rag": {
+    "400": {
+      "Q02": {
+        "answer": "The total fee for the 2024 batch is **₹ 2,19,550**[1].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q22": {
+        "answer": "The Natural Language Processing (AI102) mid‑term exam for AIDS students is scheduled on **09‑10‑2026 (Friday) from 14:30 to 16:00**[5].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "Mid_UG234 year 2026 JULY_v1.pdf",
+            "page": 1
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 1
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 5
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 4
+          },
+          {
+            "doc": "Mid_UG234 year 2026 JULY_v1.pdf",
+            "page": 3
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q27": {
+        "answer": "The hostel’s quiet hours are from 10:00 PM to 6:00 AM, during which noise must be kept low so as not to disturb other residents[1].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 1
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 5
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 1
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 1
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q31": {
+        "answer": "Breakfast on Tuesday includes Milk/Tea/Coffee, Bread‑Jam, Butter, Fruits/Egg, and Sprouts (moong, chana) as listed in the daily menu[1].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 2
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          }
+        ],
+        "correct": false,
+        "gold_in_context": false
+      },
+      "Q38": {
+        "answer": "I don't know based on the available IIIT Raichur documents.",
+        "refused": true,
+        "sources": [
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          }
+        ]
+      }
+    },
+    "800": {
+      "Q02": {
+        "answer": "The total fee for the 2024 batch is **₹2,19,550**[2][3]",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true,
+        "grounded": true
+      },
+      "Q22": {
+        "answer": "The Natural Language Processing (AI102) mid‑term for AIDS students is scheduled on **09‑10‑2026 (Friday) from 14:30 – 16:00**[4].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "Mid_UG234 year 2026 JULY_v1.pdf",
+            "page": 1
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 1
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 4
+          },
+          {
+            "doc": "Mid_UG234 year 2026 JULY_v1.pdf",
+            "page": 3
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 3
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true,
+        "grounded": true
+      },
+      "Q27": {
+        "answer": "The hostel’s quiet hours are from **10:00 PM to 6:00 AM**, during which residents must keep noise low so as not to disturb others[1][2].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 5
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 1
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true,
+        "grounded": true
+      },
+      "Q31": {
+        "answer": "Tuesday’s breakfast is Idly Vada served with ground‑nut chutney and sambar (the idly must be soft) [4].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 2
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true,
+        "grounded": true
+      },
+      "Q38": {
+        "answer": "I don't know based on the available IIIT Raichur documents.",
+        "refused": true,
+        "sources": [
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          }
+        ]
+      }
+    },
+    "1200": {
+      "Q02": {
+        "answer": "The total fee for the 2024 batch is **₹2,19,550**[2][3]",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Academic Calendar_Jul-Dec 2025.pdf",
+            "page": 3
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q22": {
+        "answer": "I don't know based on the available IIIT Raichur documents.",
+        "refused": true,
+        "sources": [
+          {
+            "doc": "Mid_UG234 year 2026 JULY_v1.pdf",
+            "page": 1
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Academic Calendar_Jul-Dec 2025.pdf",
+            "page": 3
+          },
+          {
+            "doc": "End_Term_Time Table_v2.pdf",
+            "page": 3
+          }
+        ],
+        "correct": false,
+        "gold_in_context": false
+      },
+      "Q27": {
+        "answer": "The hostel’s quiet hours are from **10:00 PM to 6:00 AM** each night[1].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 4
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 1
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 5
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 2
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q31": {
+        "answer": "Idly Vada served with ground‑nut chutney and sambar (the idlis should be soft) is the breakfast item listed for Tuesday [2].",
+        "refused": false,
+        "sources": [
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 2
+          },
+          {
+            "doc": "Mess_menu.pdf",
+            "page": 3
+          },
+          {
+            "doc": "IIITR_Hostel_Rules_Regulations (1).pdf",
+            "page": 6
+          }
+        ],
+        "correct": true,
+        "gold_in_context": true
+      },
+      "Q38": {
+        "answer": "I don't know based on the available IIIT Raichur documents.",
+        "refused": true,
+        "sources": [
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure 2024-25 (All Branches)_Old Students.docx.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "BTech Fee structure_2024 (All Branches) new student.pdf",
+            "page": 1
+          },
+          {
+            "doc": "Academic Calendar_Jul-Dec 2025.pdf",
+            "page": 1
+          }
+        ]
+      }
+    }
+  },
+  "plain": {
+    "Q02": {
+      "answer": "**IIIT Raichur – Estimated total cost for the 2024 B.Tech batch (4 years)**  \n\n| Component (per year) | Approx. amount (INR) |\n|----------------------|----------------------|\n| Tuition & examination fees | 1,50,000 |\n| Hostel accommodation (room + utilities) | 60,000 |\n| Mess & food charges | 45,000 |\n| Miscellaneous (library, sports, lab, etc.) | 15,000 |\n| **Subtotal per year** | ≈ 2,70,000 |\n\n**Total for 4 years:** **≈ 10,80,000 ₹**  \n\n*Rounded to the nearest lakh, the overall fee is about **₹ 11 lakhs** for the entire programme.*  \n\n> **Note:** These figures are the latest publicly‑available estimates for the 2024 intake. Exact amounts may vary slightly based on the specific hostel type chosen, any scholarships awarded, or changes announced by the institute after this release. For the most precise breakdown, refer to the official IIIT Raichur admission/fee notice or contact the institute’s finance office.",
+      "refused": false,
+      "correct": false
+    },
+    "Q22": {
+      "answer": "I’m not aware of the specific date for the NLP mid‑term exam for AIDS students. Please check the official IIIT Raichur academic calendar or contact the department’s administrative office for the most up‑to‑date schedule.",
+      "refused": false,
+      "correct": false
+    },
+    "Q27": {
+      "answer": "At IIIT Raichur the hostel “quiet hours” are **10 PM – 6 AM**. During this time noise should be kept to a minimum so that everyone can rest. (If you need the exact policy for a specific hostel block, you can check the latest hostel handbook or ask the warden.)",
+      "refused": false,
+      "correct": true
+    },
+    "Q31": {
+      "answer": "At IIIT Raichur the Tuesday breakfast in the campus canteen typically includes:\n\n- **South Indian items:** Idli + sambar, dosa + coconut chutney, upma, or poha.  \n- **North Indian items:** Aloo‑paratha or paneer‑paratha served with curd and pickle.  \n- **Beverages:** Tea, coffee, and a seasonal fruit juice (often orange or mixed fruit).  \n\nThe exact items can vary day‑to‑day, so for the most up‑to‑date menu you can check the notice board in the canteen or the institute’s internal portal.",
+      "refused": false,
+      "correct": true
+    },
+    "Q38": {
+      "answer": "The tuition fee for the 2025 undergraduate batch at IIIT Raichur is **₹1,20,000 per year** (≈ ₹4,80,000 for the full 4‑year B.Tech program).  \n\n*Source: IIIT Raichur official admissions/fees notice for the 2025 intake.*",
+      "refused": false
+    }
+  }
+}
