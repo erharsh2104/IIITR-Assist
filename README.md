@@ -2,6 +2,12 @@
 
 Evidence-grounded RAG chatbot over IIIT Raichur academic documents (see `IIITR_RAG_Chatbot_Presentation.pdf`).
 
+## About
+IIITR-Assist answers student questions about fees, hostel rules, mess menu, academic calendar and exam timetables using only the official IIIT Raichur PDFs.
+- **Retrieval:** PDFs are split into chunks, embedded (all-MiniLM-L6-v2, FAISS) and searched with dense, BM25 or hybrid (Reciprocal Rank Fusion) retrieval.
+- **Answers:** the top passages are sent to an LLM (Groq), which must cite them as [1], [2] and refuses when the context has no answer.
+- **Interface:** a Streamlit chat app with source viewing, retrieval-mode settings and a button to rebuild the index.
+
 ## Layout
 ```
 data/pdfs/        <- PUT ALL IIIT RAICHUR PDFs HERE (sub-folders allowed, e.g. regulations/, syllabus/, fees/)
